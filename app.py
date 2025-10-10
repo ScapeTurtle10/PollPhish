@@ -4,8 +4,8 @@ import requests
 app = Flask(__name__)
 
 # Telegram bot token and chat ID
-BOT_TOKEN = "8439121941:AAHzTfzRFLhkmUgTIyq9CGO7hrGBzu7NPzY"
-CHAT_ID = "7283864781"  
+BOT_TOKEN = 
+CHAT_ID = 
 
 # Load the HTML file
 with open("index.html", "r") as f:
@@ -32,3 +32,4 @@ def submit():
 
 if __name__ == "__main__":
     app.run(debug=True)
+
